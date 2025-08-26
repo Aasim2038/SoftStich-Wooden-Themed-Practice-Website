@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+}
+
+
+.main {
+  background-image: url("assets/hero-img.jpg");
+  height: 38rem;
+  width: 100;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  position: relative;
+  top: 0;
+}
+
+
+/**** navbar ****/
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  
+}
+
+.logo a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links ul {
+    display: flex;
+}
+
+.nav-links li a {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  height: 1.2em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.nav-links li a .icon {
+  transform: translateY(100%);
+  opacity: 0;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.nav-links li a .text {
+  transform: translateY(0%);
+  transition: transform 0.3s;
+}
+
+.nav-links li a:hover .text {
+  transform: translateY(-100%);
+}
+
+.nav-links li a:hover .icon {
+  transform: translateY(-100%);
+  opacity: 1;
+}
+
+.login a {
+  display: inline-block;  /* ✅ Add this line */
+  text-decoration: none;
+  color: white;
+  padding-right: 12px;
+  transition: 0.3s;
+}
+
+
+.login a:hover{
+transform: scale(1.5);
+color: rgb(170, 250, 181);
+}
+
+/**** headline ****/
+
+.headline{
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    font-size: 1.4rem;
+    color: white;
+}
+
+/**** New Section ****/
+
+section{
+    height: 37.89rem;
+    width: 100%;
+}
